@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated at setup time — don't commit, recreate locally
+data/sample.db
+data/chroma/
+
+# Local-only notes (keep on your machine, not in the repo)
+GUIDE.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
